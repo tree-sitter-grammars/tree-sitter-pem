@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-pem
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-pem
 VERSION := 0.3.0
+DESCRIPTION := PEM grammar for tree-sitter
 
 # repository
 SRC_DIR := src
